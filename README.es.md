@@ -4,6 +4,7 @@
 ![PowerShell 5.1](https://img.shields.io/badge/PowerShell-5.1-blue)
 ![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)
 [![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-2563eb)](https://davidgori.github.io/ADFlow/?lang=es)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
 
 *Read in [English](README.md).*
 
@@ -478,6 +479,17 @@ tools/Update-Screenshots.ps1  regenera las imágenes de docs/ a partir de la dem
 docs/LAB.es.md             guía del laboratorio (Hyper-V + Windows Server Evaluation)
 tests/                     tests de Pester y el módulo ActiveDirectory simulado
 ```
+
+## Autor
+
+<!-- author-section -->
+Hecho por **David Gómez Rivas**, técnico de soporte IT y sistemas. **Disponible para trabajar** en soporte IT o administración de sistemas (presencial o remoto).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_G%C3%B3mez_Rivas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) [![Email](https://img.shields.io/badge/Email-david.gm.ri%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:david.gm.ri@gmail.com) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
+
+Si este proyecto te ahorra tiempo, puedes [apoyarlo en Ko-fi](https://ko-fi.com/davidgmri). Es totalmente opcional: seguirá siendo gratis. Una ⭐ también ayuda.
+
+Más proyectos en [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## Licencia
 
